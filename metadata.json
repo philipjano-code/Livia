@@ -1,0 +1,5 @@
+{
+  "name": "BookFlow",
+  "description": "A minimalistic book tracker with AI-generated covers and progress visualization.",
+  "requestFramePermissions": ["camera"]
+}
